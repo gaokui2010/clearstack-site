@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ClearStack Tools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">CS</span>
+        <span>ClearStack Tools</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Products</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund.html">Refunds</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap narrow doc-body">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date: January 1, 2027 · Applies to all ClearStack Tools browser extensions, IDE plugins, and web pages.</p>
+
+    <div class="notice">
+      Short version: ClearStack Tools software runs locally on your machine. We do not collect analytics, browsing history, source code, database contents, screenshots, or environment variables.
+    </div>
+
+    <h2>1. Data we do not collect</h2>
+    <ul>
+      <li>No usage telemetry, crash reporters, ad networks, or third-party tracking scripts.</li>
+      <li>No remote servers storing your webpage tables, HTTP headers, screenshots, cookies, localStorage, logs, database credentials, or <code>.env</code> secrets.</li>
+      <li>No sale, rental, or sharing of user data with third parties.</li>
+    </ul>
+
+    <h2>2. License verification &amp; payments</h2>
+    <p>
+      For Chrome and VS Code extensions, optional Pro purchases and license checks are processed by our Merchant of Record, <strong>Creem</strong> (<code>api.creem.io</code>).
+      When you explicitly click <strong>Activate</strong>, <strong>Verify</strong>, or <strong>Deactivate</strong> inside an extension, the extension sends only your license key and a local activation instance identifier to Creem’s public license API to confirm entitlement.
+      No browsing data or file content is ever sent. License status is cached locally in your browser or editor storage so Pro features continue working offline for up to 7 days.
+    </p>
+    <p>
+      For JetBrains IDE plugins, optional paid licenses and invoicing are handled directly by <strong>JetBrains Marketplace</strong> through the built-in JetBrains licensing framework (<code>LicensingFacade</code>).
+    </p>
+
+    <h2>3. Product-specific permissions</h2>
+
+    <table class="spec">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Data processed locally</th>
+          <th>External requests</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="sheetpull">
+          <td><strong>SheetPull</strong> (Chrome)</td>
+          <td>Reads visible HTML tables/grids only on the active tab when invoked (<code>activeTab</code>, <code>scripting</code>). Saves exports locally via <code>downloads</code> and stores presets in <code>chrome.storage</code>.</td>
+          <td>Only explicit Creem license actions (<code>api.creem.io</code>) and checkout links clicked by the user.</td>
+        </tr>
+        <tr id="headbench">
+          <td><strong>HeadBench</strong> (Chrome)</td>
+          <td>Compiles user-defined header/query/redirect rules into native Chrome Manifest V3 <code>declarativeNetRequest</code> rules. Never reads HTTP request or response bodies.</td>
+          <td>Only explicit Creem license actions (<code>api.creem.io</code>).</td>
+        </tr>
+        <tr id="shotmark">
+          <td><strong>ShotMark</strong> (Chrome)</td>
+          <td>Captures the active tab on explicit click (<code>activeTab</code>, <code>scripting</code>) and renders annotations, redactions, and PDFs on a local browser canvas.</td>
+          <td>Only explicit Creem license actions (<code>api.creem.io</code>).</td>
+        </tr>
+        <tr id="specpick">
+          <td><strong>SpecPick</strong> (Chrome)</td>
+          <td>Injects an isolated Shadow DOM style/spacing overlay on the active tab only when clicked (<code>activeTab</code>, <code>scripting</code>). Saves exported design tokens or SVG assets locally via <code>downloads</code>.</td>
+          <td>Only explicit Creem license actions (<code>api.creem.io</code>).</td>
+        </tr>
+        <tr id="jetbrains">
+          <td><strong>TablePane, ReqPad, TraceTail, EnvDeck, GridSheet, QueryGlue</strong> (JetBrains)</td>
+          <td>All files, logs, spreadsheets, SQL captures, collections, and <code>.env</code> secrets stay strictly on your machine. TablePane and ReqPad store passwords and secret variables in JetBrains <code>PasswordSafe</code>.</td>
+          <td>None by the plugins themselves (database and HTTP requests in TablePane/ReqPad go solely to endpoints you explicitly configure).</td>
+        </tr>
+        <tr id="vscode">
+          <td><strong>TraceTail, SqlPeek, EnvDeck &amp; ReqPad</strong> (VS Code)</td>
+          <td>Reads and edits local log, SQLite, CSV, TSV, JSONL, <code>.env</code>, and <code>.reqpad</code> collection files strictly inside your local VS Code host. ReqPad stores secret environment variables in VS Code <code>SecretStorage</code>.</td>
+          <td>Only user-entered HTTP endpoints in ReqPad and explicit Creem license actions (<code>api.creem.io</code>).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Hosted Apify MCP Actors</h2>
+    <p>
+      Our public Actors hosted on Apify Store execute inside Apify’s cloud platform under Apify’s terms and privacy policy. Inputs you supply to an Actor run are used only to query the requested public upstream APIs and return results to your Apify dataset or MCP client.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      Questions about privacy or data handling can be sent to <a href="mailto:gaokui072@gmail.com">gaokui072@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2027 ClearStack Tools (Kui Gao).</span>
+      <div class="footer-links">
+        <a href="index.html">Products</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund.html">Refund Policy</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
